@@ -1,0 +1,9 @@
+/Users/gianmarcofantini/wokspace-corso-IA/App_Meteo/app_meteo/src/main/java/com/app_meteo/Main.java
+/Users/gianmarcofantini/wokspace-corso-IA/App_Meteo/app_meteo/src/main/java/com/app_meteo/service/DataNotFoundException.java
+/Users/gianmarcofantini/wokspace-corso-IA/App_Meteo/app_meteo/src/main/java/com/app_meteo/WebServer.java
+/Users/gianmarcofantini/wokspace-corso-IA/App_Meteo/app_meteo/src/main/java/com/app_meteo/model/WheaterData.java
+/Users/gianmarcofantini/wokspace-corso-IA/App_Meteo/app_meteo/src/main/java/com/app_meteo/api/WeatherApiException.java
+/Users/gianmarcofantini/wokspace-corso-IA/App_Meteo/app_meteo/src/main/java/com/app_meteo/util/JsonParser.java
+/Users/gianmarcofantini/wokspace-corso-IA/App_Meteo/app_meteo/src/main/java/com/app_meteo/service/WeatherService.java
+/Users/gianmarcofantini/wokspace-corso-IA/App_Meteo/app_meteo/src/main/java/com/app_meteo/ui/ConsoleUI.java
+/Users/gianmarcofantini/wokspace-corso-IA/App_Meteo/app_meteo/src/main/java/com/app_meteo/api/WeatherApiClient.java
